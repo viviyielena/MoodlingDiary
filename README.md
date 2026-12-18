@@ -7,7 +7,7 @@ Made by **viviyielena · Shortcake Factory** 🍰 · English y español
 🌸 **Website:** https://viviyielena.github.io/MoodlingDiary/
 
 ## Download
-**[⬇ Download Moodling Diary 1.4.5](https://github.com/viviyielena/MoodlingDiary/raw/main/download/MoodlingDiary.apk)** (Android 8 or newer)
+**[⬇ Download Moodling Diary 1.4.6](https://github.com/viviyielena/MoodlingDiary/raw/main/download/MoodlingDiary.apk)** (Android 8 or newer)
 
 **How to install:** open the APK on your Android phone (Android 8 or newer) and tap **Install**. If your phone asks, allow installs from your browser or Files app.
 
