@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moodling Diary · Shortcake Factory</title>
+<meta name="description" content="Your cozy little diary for moods, days and besties. Free Android app by Shortcake Factory.">
+<style>
+@font-face{font-family:Gaegu;src:url(fonts/gaegu_regular.woff2)}
+@font-face{font-family:Gaegu;font-weight:bold;src:url(fonts/gaegu_bold.woff2)}
+@font-face{font-family:Mochiy;src:url(fonts/mochiy_pop_one.woff2)}
+:root{--pink:#ff6fae;--ink:#4a2a3d;--muted:#93697f;--line:#f4d3e2;--soft:#ffe1ee}
+*{box-sizing:border-box}
+body{margin:0;background:#fff6fa;background-image:radial-gradient(#f6dbe7 1.5px,transparent 1.6px);background-size:22px 22px;color:var(--ink);font-family:Gaegu,'Comic Sans MS',sans-serif;font-size:21px;line-height:1.45;letter-spacing:.5px}
+.wrap{max-width:980px;margin:0 auto;padding:28px 20px 60px}
+header{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin-top:24px}
+.bun{width:110px;flex:none}
+h1{font-family:Mochiy;font-weight:normal;font-size:clamp(40px,7vw,64px);margin:0;line-height:1.05}
+h1 b{color:var(--pink);font-weight:normal}
+.tag{font-size:26px;margin:6px 0 0}
+.by{color:var(--muted);font-size:19px}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin:26px 0 6px;align-items:center}
+.btn{display:inline-block;background:var(--pink);color:#fff;text-decoration:none;font-weight:bold;font-size:24px;padding:12px 26px;border-radius:18px;box-shadow:0 5px 0 #c94c88}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 #c94c88}
+.small{color:var(--muted);font-size:18px}
+h2{font-family:Mochiy;font-weight:normal;font-size:30px;margin:46px 0 14px}
+h2 span{background:linear-gradient(transparent 58%,#ffe58a 58%);padding:0 6px}
+.shots{display:flex;gap:18px;overflow-x:auto;padding:8px 4px 20px;scroll-snap-type:x mandatory}
+.shots img{height:520px;border-radius:30px;border:8px solid #3b2340;box-shadow:0 12px 24px rgba(120,40,90,.18);scroll-snap-align:start;flex:none}
+.wide{width:100%;max-width:760px;border-radius:26px;box-shadow:0 12px 24px rgba(120,40,90,.18);display:block}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:#fff;border:2px solid var(--line);border-radius:10px;padding:18px 18px 14px;box-shadow:4px 4px 0 #f4c4da;position:relative}
+.card .e{font-size:30px}
+.card b{display:block;font-size:23px}
+ol li{margin:6px 0}
+.note{background:var(--soft);border-radius:14px;padding:14px 18px;margin-top:14px}
+footer{margin-top:60px;text-align:center;color:var(--muted);font-size:18px}
+@media(max-width:600px){.shots img{height:440px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<svg class="bun" viewBox="0 0 48 52" aria-hidden="true"><ellipse cx="15" cy="12" rx="6" ry="12" fill="#ff8cc0"/><ellipse cx="33" cy="12" rx="6" ry="12" fill="#ff8cc0"/><ellipse cx="24" cy="32" rx="22" ry="19" fill="#ff8cc0"/><path d="M13 30q4-4 8 0M27 30q4-4 8 0" stroke="#3b2340" stroke-width="2.2" fill="none" stroke-linecap="round"/><path d="M19 37q5 5 10 0" stroke="#3b2340" stroke-width="2.2" fill="none" stroke-linecap="round"/><ellipse cx="11" cy="36" rx="4" ry="2.5" fill="#ff5a9e" opacity=".6"/><ellipse cx="37" cy="36" rx="4" ry="2.5" fill="#ff5a9e" opacity=".6"/></svg>
+<div>
+<h1><b>Moodling</b> Diary</h1>
+<p class="tag">your cozy little diary for moods, days and besties 🐰💕</p>
+<div class="by">by viviyielena · Shortcake Factory 🍰 · English y español</div>
+</div>
+</header>
+
+<div class="cta">
+<a class="btn" href="https://github.com/viviyielena/MoodlingDiary/releases/latest">⬇ Download for Android</a>
+<span class="small">Free · Android 8 or newer · version <span id="ver">1.4.1</span></span>
+</div>
+
+<h2><span>Take a peek 👀</span></h2>
+<div class="shots">
+<img src="shots/today.jpg" alt="Morning check-in with mood, energy, sleep and weather">
+<img src="shots/tasks.jpg" alt="Today's star with dailies and to-dos done">
+<img src="shots/lookback.jpg" alt="Mood calendar for the month">
+<img src="shots/friends.jpg" alt="Friends list with their moods">
+<img src="shots/extras.jpg" alt="Star shop and open-when letters">
+<img src="shots/theme.jpg" alt="Create a theme with a color picker">
+</div>
+<p class="small">Pictures use a pretend user. Swipe to see more →</p>
+
+<h2><span>What's inside ✨</span></h2>
+<div class="grid">
+<div class="card"><span class="e">🌸</span><b>Check in 3 times a day</b>Mood, energy, sleep, weather, feelings and "Today I…" for morning, midday and night.</div>
+<div class="card"><span class="e">⭐</span><b>Earn stars</b>Tick off dailies and to-dos, drink your water, do your self-care, and earn the day's star.</div>
+<div class="card"><span class="e">💌</span><b>Share with besties</b>Add friends by username. Once they accept, you can read each other's diaries and leave reactions.</div>
+<div class="card"><span class="e">🎁</span><b>Star shop &amp; letters</b>Spend stars to ask a friend for a treat, and write open-when letters to friends or yourself.</div>
+<div class="card"><span class="e">🎨</span><b>Make it yours</b>Your own colors, fonts, text size and saved looks, plus your own words for feelings.</div>
+<div class="card"><span class="e">🔒</span><b>Secret space</b>A PIN-locked spot for private notes, photos and links.</div>
+<div class="card"><span class="e">🍳</span><b>Kitchen</b>Save recipes and meals with photos.</div>
+<div class="card"><span class="e">🔔</span><b>Gentle reminders</b>Little nudges for your morning, midday and night check-ins.</div>
+</div>
+
+<h2><span>8 cute widgets 📱</span></h2>
+<img class="wide" src="shots/widgets.jpg" alt="The 8 Moodling Diary home screen widgets">
+
+<h2><span>How to install 🐰</span></h2>
+<ol>
+<li>On your Android phone, tap <b>Download for Android</b> and download the <b>.apk</b> file.</li>
+<li>Open it from your notifications or your Files app, then tap <b>Install</b>.</li>
+<li>If your phone asks, allow installing apps from your browser or Files app.</li>
+<li>Open Moodling Diary, sign in with Google, and pick your name and username.</li>
+</ol>
+<div class="note">Updating? Download the new version and install it right over the old one. Your diary is saved in your account, so nothing gets lost.</div>
+
+<h2><span>Privacy 💗</span></h2>
+<p>Your diary is saved in your own account so it works on any phone you sign in on. Only friends you accept can read it, and only the parts you share. Your secret space and your About me lines set to "only me" stay just for you.</p>
+
+<footer>Made with love by viviyielena · Shortcake Factory 🍰<br>© 2026 viviyielena. All rights reserved.</footer>
+</div>
+</body>
+</html>
